@@ -2,9 +2,9 @@
   "name": "@fandhe-ai/shared-config-vitest",
   "version": "0.0.0",
   "dependencies": {
-    "@vitest/coverage-v8": "4.1.4",
+    "@vitest/coverage-v8": "4.1.12",
     "happy-dom": "21.0.4",
-    "vitest": "4.1.4"
+    "vitest": "4.1.12"
   },
   "devDependencies": {
     "@commitlint/cli": "20.5.0",
